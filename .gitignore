@@ -3,3 +3,17 @@
 /.vite
 .DS_Store
 .env
+
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+
+# Build
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
