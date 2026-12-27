@@ -5,24 +5,37 @@ import StoreGrid from '../components/StoreGrid.jsx';
 export default function Home() {
   return (
     <main className="homePage">
-      <section className="hero" id="top">
-        <div className="hero__copy">
-          <p className="eyebrow"><span /> COLLECTION / AW26</p>
-          <h1>Define your<br /><em>silhouette.</em></h1>
-          <p className="hero__tagline">TAILORING / FORM / IDENTITY</p>
-          <Link className="goldButton" to="/store">EXPLORE COLLECTION <span>⟶</span></Link>
-          <Link className="hero__discover" to="/about">DISCOVER THE BRAND <span>↗</span></Link>
+      <section className="hero hero--editorial" id="top">
+        <div className="hero__background" aria-hidden="true">
+          <img src="/assets/hero-campaign-full.jpg" alt="" />
         </div>
-        <div className="hero__visual">
-          <img src="/assets/inoahji-hero.jpg" alt="iNOAHJI AW26 dark tailoring campaign" />
-          <span className="hero__caption">iNOAHJI — CAMPAIGN 001</span>
+        <div className="hero__shade" aria-hidden="true" />
+
+        <div className="hero__copy">
+          <p className="eyebrow"><span /> iNOAHJI / AW26 CAMPAIGN</p>
+          <h1>Define your<br /><em>silhouette.</em></h1>
+          <p className="hero__tagline">Neo-Gothic Luxury / Old Money / Dark Academia</p>
+          <Link className="hero__viewButton" to="/store">VIEW COLLECTION <span>⟶</span></Link>
+        </div>
+
+        <Link className="heroMannequin" to="/store" aria-label="Explore the iNOAHJI virtual mannequin">
+          <div className="heroMannequin__copy">
+            <p>VIRTUAL<br />MANNEQUIN</p>
+            <span>Створи власний образ<br />із речей iNOAHJI</span>
+          </div>
+          <img src="/assets/virtual-mannequin.jpg" alt="Манекен у чорному образі iNOAHJI" />
+          <span className="heroMannequin__arrow">⟶</span>
+        </Link>
+
+        <div className="hero__pagination" aria-label="Campaign slide">
+          <span>01</span><i /> <span>03</span>
         </div>
       </section>
 
       <section className="collectionBlock" id="collection">
         <div className="sectionHead">
-          <div><p className="eyebrow"><span /> FEATURED PIECES</p><h2>iNOAHJI <em>Collection</em></h2></div>
-          <Link to="/store" className="allProducts">ALL PRODUCTS <span>⟶</span></Link>
+          <div><p className="eyebrow"><span /> NEW COLLECTION</p><h2>iNOAHJI <em>Collection</em></h2></div>
+          <Link to="/store" className="allProducts">ДО КАТАЛОГУ <span>⟶</span></Link>
         </div>
         <StoreGrid />
       </section>
