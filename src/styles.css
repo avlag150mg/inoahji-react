@@ -10,3 +10,58 @@
 /* Other pages retain their layout */.aboutWrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:34px;align-items:center;margin-top:10px}.aboutImg{overflow:hidden;border:1px solid var(--line);background:#151514}.pixelCanvas{width:100%;height:auto;display:block;aspect-ratio:1/1}.aboutText h3{font-family:var(--serif);font-size:24px;font-weight:500}.aboutText p{color:var(--muted);line-height:1.8;font-size:13px}.small{color:var(--muted);font-size:10px}.input{width:100%;padding:13px;border:1px solid var(--line);background:#141412;color:var(--text)}main>.section{padding-top:100px}
 @media(max-width:800px){.hero{grid-template-columns:42% 58%;height:500px}.hero__copy{padding-left:8%}.hero__copy h1{font-size:clamp(43px,6vw,58px)}.storeGrid{gap:10px}.productCard__visual{height:190px}.mannequinBlock{grid-template-columns:42% 58%}.siteFooter__main{grid-template-columns:1fr .5fr .6fr}}
 @media(max-width:560px){.siteHeader{height:60px}.siteHeader__inner{padding:0 5vw}.siteLogo{font-size:22px}.siteNav,.siteHeader__right{display:none}.navToggle{display:block}.hero{grid-template-columns:1fr;height:auto;min-height:0;padding-top:60px}.hero__copy{padding:40px 8vw 30px}.hero__copy .eyebrow{margin-bottom:27px}.hero__copy h1{font-size:clamp(52px,14vw,70px)}.hero__tagline{margin:17px 0 20px}.hero__discover{margin-top:27px}.hero__visual{height:290px}.collectionBlock{padding:30px 5vw}.sectionHead h2{font-size:32px}.sectionHead{align-items:end}.allProducts{font-size:7px}.storeGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}.productCard__visual{height:clamp(145px,43vw,205px)}.productCard__name,.productCard__price{font-size:11px}.mannequinBlock{grid-template-columns:1fr}.mannequinCopy{padding:35px 8vw}.mannequinVisual{min-height:270px}.siteFooter{padding:28px 6vw 15px}.siteFooter__main{grid-template-columns:1fr 1fr;gap:25px}.siteFooter__brand{grid-column:1/-1}.siteFooter__brand>a{font-size:30px}.siteFooter__bottom{font-size:6px;flex-direction:column}.siteFooter__bottom div{gap:10px}.aboutWrap{grid-template-columns:1fr}}
+
+/* iNOAHJI full-bleed editorial hero update */
+.hero--editorial{
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  align-items:center;
+  min-height:430px;
+  height:clamp(430px, 31vw, 520px);
+  padding:66px 5vw 0;
+  overflow:hidden;
+  border-bottom:1px solid rgba(255,255,255,.16);
+  background:#080807;
+}
+.hero__background,.hero__shade{position:absolute;inset:0;z-index:-2}
+.hero__background img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 43%;filter:grayscale(100%) brightness(.78) contrast(1.08)}
+.hero__shade{z-index:-1;background:linear-gradient(90deg,rgba(5,5,5,.92) 0%,rgba(5,5,5,.66) 27%,rgba(5,5,5,.08) 59%,rgba(5,5,5,.28) 100%),linear-gradient(0deg,rgba(0,0,0,.38),transparent 38%)}
+.hero--editorial .hero__copy{width:min(48%,590px);padding:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.hero--editorial .hero__copy .eyebrow{margin:0 0 28px;color:#c7ad7c}
+.hero--editorial .hero__copy h1{font-family:var(--serif);font-size:clamp(48px,5.1vw,76px);line-height:.96;letter-spacing:-.045em;font-weight:500;margin:0;text-transform:uppercase}
+.hero--editorial .hero__copy h1 em{font-weight:500}
+.hero--editorial .hero__tagline{font-size:clamp(11px,1.1vw,15px);letter-spacing:.025em;margin:22px 0 30px;color:#d0cbc3}
+.hero__viewButton{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-width:220px;padding:14px 18px;border:1px solid rgba(232,226,216,.72);color:#eee8df;text-decoration:none;font-size:10px;letter-spacing:.13em;transition:background .25s,border-color .25s}
+.hero__viewButton:hover{background:#d1b681;color:#100f0d;border-color:#d1b681}
+.hero__viewButton span{font-size:18px;color:#d1b681}
+.hero__viewButton:hover span{color:#100f0d}
+.heroMannequin{position:absolute;right:4.2vw;top:17%;width:min(360px,27vw);height:225px;display:block;color:#eee8df;text-decoration:none;border:1px solid rgba(232,226,216,.48);background:rgba(8,8,8,.78);backdrop-filter:blur(5px);overflow:hidden;transition:border-color .25s,background .25s}
+.heroMannequin:hover{border-color:#c9aa6c;background:rgba(8,8,8,.9)}
+.heroMannequin__copy{position:absolute;z-index:2;left:7%;top:12%;max-width:57%}
+.heroMannequin__copy p{font-family:var(--serif);font-size:clamp(17px,1.45vw,23px);line-height:1.15;letter-spacing:.035em;margin:0 0 22px}
+.heroMannequin__copy span{font-size:12px;line-height:1.65;color:#bcb6ad}
+.heroMannequin>img{position:absolute;right:1%;bottom:0;width:46%;height:94%;max-width:none;object-fit:contain;object-position:center bottom;filter:grayscale(100%) brightness(.95)}
+.heroMannequin__arrow{position:absolute;right:5%;bottom:7%;z-index:3;width:43px;height:37px;border:1px solid rgba(232,226,216,.6);display:grid;place-items:center;font-size:22px;line-height:1}
+.hero__pagination{position:absolute;right:5vw;bottom:8%;display:flex;align-items:center;gap:12px;color:#e6dfd5;font-size:11px;letter-spacing:.12em}
+.hero__pagination i{display:block;width:76px;height:1px;background:rgba(232,226,216,.7)}
+.hero__pagination span:last-child{color:#a9a197}
+@media(max-width:900px){
+ .hero--editorial{height:480px;min-height:480px;padding-left:6vw}
+ .hero--editorial .hero__copy{width:52%}
+ .heroMannequin{right:4vw;top:15%;width:34vw;height:205px}
+ .heroMannequin__copy span{font-size:10px}
+}
+@media(max-width:600px){
+ .hero--editorial{height:690px;min-height:690px;align-items:flex-start;padding:125px 7vw 0}
+ .hero__background img{object-position:58% center}
+ .hero__shade{background:linear-gradient(90deg,rgba(5,5,5,.78),rgba(5,5,5,.12)),linear-gradient(0deg,rgba(0,0,0,.8),transparent 75%)}
+ .hero--editorial .hero__copy{width:100%;max-width:440px}
+ .hero--editorial .hero__copy h1{font-size:clamp(43px,12vw,62px)}
+ .hero--editorial .hero__tagline{max-width:290px;line-height:1.6}
+ .heroMannequin{top:auto;right:7vw;bottom:62px;width:min(330px,86vw);height:180px}
+ .heroMannequin__copy p{font-size:18px;margin-bottom:12px}
+ .heroMannequin__copy span{font-size:10px}
+ .heroMannequin>img{width:43%}
+ .hero__pagination{display:none}
+}
