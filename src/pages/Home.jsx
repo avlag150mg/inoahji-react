@@ -1,59 +1,42 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import StoreGrid from '../components/StoreGrid.jsx';
-import PixelCanvas from '../components/PixelCanvas.jsx';
 
 export default function Home() {
   return (
-    <main>
+    <main className="homePage">
       <section className="hero" id="top">
-        <div className="hero__bg">
-          <img src="/assets/hero.png" alt="" />
+        <div className="hero__copy">
+          <p className="eyebrow"><span /> COLLECTION / AW26</p>
+          <h1>Define your<br /><em>silhouette.</em></h1>
+          <p className="hero__tagline">TAILORING / FORM / IDENTITY</p>
+          <Link className="goldButton" to="/store">EXPLORE COLLECTION <span>⟶</span></Link>
+          <Link className="hero__discover" to="/about">DISCOVER THE BRAND <span>↗</span></Link>
         </div>
-        <div className="hero__veil" aria-hidden="true"></div>
-
-        <div className="container hero__content">
-          <h1 className="hero__title">COLLECTION</h1>
-
-          <div className="hero__campaign" id="campaign">
-            <h2 className="kicker">OUR CAMPAIGN</h2>
-            <p className="bodyText">
-              At iNOAHJI each season unfolds a lead story — say, gauzy.
-              Driven through oversize minimalism, structure, and deep minimalism.
-            </p>
-          </div>
+        <div className="hero__visual">
+          <img src="/assets/inoahji-hero.jpg" alt="iNOAHJI AW26 dark tailoring campaign" />
+          <span className="hero__caption">iNOAHJI — CAMPAIGN 001</span>
         </div>
       </section>
 
-      <section className="section" id="store">
-        <div className="container">
-          <h2 className="sectionTitle">OUR STORE</h2>
-          <StoreGrid />
-          <p className="small" style={{ marginTop: 18 }}>
-            Відкрити окрему сторінку: <Link to="/store">Store →</Link>
-          </p>
+      <section className="collectionBlock" id="collection">
+        <div className="sectionHead">
+          <div><p className="eyebrow"><span /> FEATURED PIECES</p><h2>iNOAHJI <em>Collection</em></h2></div>
+          <Link to="/store" className="allProducts">ALL PRODUCTS <span>⟶</span></Link>
         </div>
+        <StoreGrid />
       </section>
 
-      <section className="section" id="about">
-        <div className="container">
-          <h2 className="sectionTitle">ABOUT iNOAHJI</h2>
-          <div className="aboutWrap">
-            <div className="aboutImg">
-              <PixelCanvas src="/assets/portrait.jpg" pixel={18} />
-            </div>
-            <div className="aboutText">
-              <h3>ABOUT iNOAHJI</h3>
-              <p>
-                iNOAHJI reshapes the dialectics of neo-fashion identity. Through bold form,
-                turns and controlled chaos, the brand challenges traditional boundaries,
-                and expresses a new sculptural direction.
-              </p>
-              <p className="small" style={{ marginTop: 14 }}>
-                Окрема сторінка: <Link to="/about">About →</Link>
-              </p>
-            </div>
-          </div>
+      <section className="mannequinBlock" id="campaign">
+        <div className="mannequinCopy">
+          <p className="eyebrow"><span /> DIGITAL SHOWROOM</p>
+          <h2>Virtual<br /><em>Mannequin</em></h2>
+          <p className="mannequinLead">STYLIZE. &nbsp; COMBINE. &nbsp; VISUALIZE.</p>
+          <Link className="outlineGold" to="/store">TRY ON VIRTUALLY <span>⟶</span></Link>
+        </div>
+        <div className="mannequinVisual">
+          <img src="/assets/virtual-mannequin.jpg" alt="iNOAHJI virtual mannequin wearing a black outfit" />
+          <span className="mannequinIndex">01 / 03</span>
         </div>
       </section>
     </main>
