@@ -8,6 +8,7 @@ import Contact from './pages/Contact.jsx';
 import Store from './pages/Store.jsx';
 import Register from './pages/Register.jsx';
 import Login from './pages/Login.jsx';
+import Mannequin from './pages/Mannequin.jsx';
 
 function ScrollToHash() {
   const location = useLocation();
@@ -49,6 +50,7 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/store" element={<Store />} />
+            <Route path="/mannequin" element={<Mannequin />} />
               <Route path="/register" element={<Register />} />
           </Routes>
           <Footer />

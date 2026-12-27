@@ -28,13 +28,15 @@ export default function Header() {
         <div className="siteHeader__right">
           <Link to="/contact">CONTACT</Link>
           <Link to="/store">STORE <span>↗</span></Link>
+            <Link to="/mannequin">MANNEQUIN</Link>
             <Link to="/register">REGISTER</Link>
+            <Link to="/mannequin">VIRTUAL MANNEQUIN</Link>
         </div>
         <button className="navToggle" type="button" aria-label="Toggle menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)}><i/><i/></button>
       </div>
       {menuOpen && <nav className="mobileNav">
         <Link to="/about">ABOUT</Link><a href="/#collection" onClick={goCollection}>COLLECTION</a>
-        <a href="/#campaign" onClick={goCampaign}>CAMPAIGN</a><Link to="/contact">CONTACT</Link><Link to="/store">STORE</Link>
+        <a href="/#campaign" onClick={goCampaign}>CAMPAIGN</a><Link to="/contact">CONTACT</Link><Link to="/store">STORE</Link><Link to="/mannequin">MANNEQUIN</Link>
       </nav>}
     </header>
   );
