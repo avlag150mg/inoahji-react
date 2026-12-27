@@ -1,9 +1,28 @@
-
 {
   "products": [
-    { "id": "tee", "name": "iNOAHJI\nOVERSIZED TEE", "price": 60, "img": "assets/tee.svg" },
-    { "id": "hoodie", "name": "iNOAHJI ARCH\nHOODIE", "price": 200, "img": "assets/hoodie.svg" },
-    { "id": "pants", "name": "iNOAHJI WIDE\nLEG PANTS", "price": 150, "img": "assets/pants.svg" },
-    { "id": "short", "name": "iNOAHJI\nSHORT", "price": 30, "img": "assets/short.svg" }
+    {
+      "id": "tee",
+      "name": "Draped Tee",
+      "price": 160,
+      "img": "assets/product-tee.jpg"
+    },
+    {
+      "id": "trouser",
+      "name": "Wide-Leg Tailored Trouser",
+      "price": 280,
+      "img": "assets/product-trouser.jpg"
+    },
+    {
+      "id": "blazer",
+      "name": "Single-Breasted Jacket",
+      "price": 420,
+      "img": "assets/product-blazer.jpg"
+    },
+    {
+      "id": "boots",
+      "name": "Lug Leather Boots",
+      "price": 360,
+      "img": "assets/product-boots.jpg"
+    }
   ]
 }

@@ -1,33 +1,28 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import data from '../data/data.json';
 
-function normalizeImgPath(p) {
-  if (!p) return p;
-  if (p.startsWith('http://') || p.startsWith('https://') || p.startsWith('/')) return p;
-  // original project uses "assets/..."
-  return `/${p}`;
+function imagePath(path) {
+  if (!path) return '';
+  return path.startsWith('/') || /^https?:\/\//.test(path) ? path : `/${path}`;
 }
 
 export default function StoreGrid() {
-  const list = data?.products ?? [];
-
+  const products = data?.products ?? [];
   return (
     <div className="storeGrid">
-      {list.map((p) => (
-        <div className="item" key={p.id}>
-          <div className="item__img">
-            <img src={normalizeImgPath(p.img)} alt={(p.name || '').replaceAll('\n', ' ')} />
+      {products.slice(0, 4).map((product, index) => (
+        <Link className="productCard" to="/store" key={product.id}>
+          <div className="productCard__visual">
+            <img src={imagePath(product.img)} alt={product.name || 'iNOAHJI garment'} />
+            <span className="productCard__number">0{index + 1}</span>
+            <span className="productCard__quick">VIEW PIECE ↗</span>
           </div>
-          <div className="item__name">
-            {(p.name || '').split('\n').map((line, i) => (
-              <React.Fragment key={i}>
-                {line}
-                {i < (p.name || '').split('\n').length - 1 ? <br /> : null}
-              </React.Fragment>
-            ))}
+          <div className="productCard__meta">
+            <span className="productCard__name">{product.name}</span>
+            <span className="productCard__price">${product.price}</span>
           </div>
-          <p className="item__price">${p.price}</p>
-        </div>
+        </Link>
       ))}
     </div>
   );
