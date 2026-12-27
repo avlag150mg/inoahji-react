@@ -1,0 +1,43 @@
+
+.authPage{min-height:100vh;width:100%;background:#090908;color:#e7e0d5;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+.authHeader{min-height:76px;border-bottom:1px solid rgba(220,211,195,.24);display:grid;grid-template-columns:1fr 2fr 1fr;align-items:center;padding:0 3.1%;position:relative;z-index:2;background:#090908}
+.authLogo{font-family:Georgia,serif;font-size:36px;letter-spacing:.2em;color:#e8e0d5;text-decoration:none;white-space:nowrap}
+.authNav{display:flex;justify-content:center;gap:clamp(18px,3vw,52px)}
+.authNav a,.authSignIn{font-size:11px;letter-spacing:.18em;color:#e5ded3;text-decoration:none}
+.authNav a:hover,.authSignIn:hover{color:#c5ad7e}
+.authSignIn{justify-self:end;border:1px solid rgba(220,211,195,.5);padding:12px 20px}
+.authLayout{min-height:calc(100vh - 76px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.authVisual{position:relative;min-height:760px;background-image:linear-gradient(90deg,rgba(0,0,0,.08),rgba(0,0,0,.18) 65%,#090908 100%),url('/assets/registration-statue.jpg');background-size:cover;background-position:44% center;filter:grayscale(1)}
+.authVisualLabel{position:absolute;top:8%;left:5.5%;font-size:10px;line-height:2;letter-spacing:.42em;color:#e2dbd0}
+.authVisualCaption{position:absolute;bottom:6%;left:5.5%;font-family:Georgia,serif;font-size:12px;letter-spacing:.4em;color:rgba(231,224,213,.68)}
+.authFormSide{display:flex;justify-content:center;align-items:flex-start;padding:42px clamp(24px,5vw,76px) 56px}
+.authFormWrap{width:min(100%,540px);margin:0 auto}
+.authEyebrow{font-size:10px;letter-spacing:.32em;margin:0 0 22px;display:flex;align-items:center;gap:15px}
+.authEyebrow span{width:27px;height:1px;background:#bda477;display:inline-block}
+.authFormWrap h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(46px,4.6vw,68px);font-weight:400;line-height:.98;letter-spacing:-.045em;margin:0 0 20px;color:#e8e0d5}
+.authFormWrap h1 em{font-weight:400}
+.authIntro{font-size:9px;line-height:2.1;letter-spacing:.25em;color:#d0c8bc;margin:0 0 24px}
+.registerForm{display:flex;flex-direction:column;gap:11px;width:100%}
+.authField{height:51px;flex:0 0 51px;border:1px solid rgba(220,211,195,.48);display:flex;align-items:center;padding:0 15px;gap:18px;transition:border-color .2s;box-sizing:border-box}
+.authField:focus-within{border-color:#c6ad7d}
+.authField.hasError{border-color:#b76d64}
+.fieldIcon{font-family:Georgia,serif;font-size:20px;width:20px;text-align:center;color:#e4dccf;flex:none}
+.authField input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:#eee6da;font:14px Arial,sans-serif;height:100%}
+.authField input::placeholder{color:#aaa196;opacity:1}
+.passwordToggle{border:0;background:transparent;color:#c8b184;font-size:9px;letter-spacing:.14em;cursor:pointer;padding:8px}
+.fieldError{color:#d28a80;font-size:11px;margin:-6px 0 0 2px}
+.createAccountButton{display:flex;align-items:center;justify-content:center;gap:18px;width:100%;min-height:56px;margin:8px 0 0;padding:0 18px;border:1px solid #c4ae83;background:linear-gradient(100deg,#b9a47d,#d0bd96 50%,#b5a078);color:#11100d;font-weight:700;font-size:12px;letter-spacing:.17em;cursor:pointer;visibility:visible;opacity:1;position:relative;z-index:1}
+.createAccountButton:hover{filter:brightness(1.12)}
+.createAccountButton span{font-size:21px;line-height:1}
+.authDivider{display:flex;align-items:center;gap:18px;margin:24px 0 18px;font-size:9px;letter-spacing:.25em;white-space:nowrap}
+.authDivider span{height:1px;background:rgba(220,211,195,.4);flex:1}
+.socialRegister{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.socialRegister button{height:47px;background:transparent;border:1px solid rgba(220,211,195,.48);color:#e8e0d5;font-size:19px;cursor:pointer}
+.socialRegister small{font-size:9px;letter-spacing:.18em;margin-left:10px}
+.authBottomText{text-align:center;color:#d0c8bc;font-size:12px;margin:25px 0 0}
+.authBottomText a{color:#c6ad7d;text-decoration:none;border-bottom:1px solid #c6ad7d;margin-left:9px;padding-bottom:3px}
+.authNotice{font-size:11px;line-height:1.6;color:#cbb88e;margin:0;padding:10px 12px;border-left:1px solid #c6ad7d;background:rgba(198,173,125,.07)}
+.authLoginWrap .authIntro{margin-bottom:35px}
+.authLoginWrap .authBottomText{margin-top:38px}
+@media(max-width:950px){.authHeader{grid-template-columns:1fr auto;min-height:68px}.authLogo{font-size:30px}.authNav{display:none}.authLayout{grid-template-columns:.75fr 1.25fr;min-height:calc(100vh - 68px)}.authVisual{min-height:760px}.authFormSide{padding:38px 28px 48px}.authFormWrap h1{font-size:54px}}
+@media(max-width:650px){.authHeader{padding:0 18px;min-height:64px}.authLogo{font-size:25px;letter-spacing:.16em}.authSignIn{font-size:9px;padding:10px 13px}.authLayout{display:block;min-height:calc(100vh - 64px);position:relative}.authVisual{position:absolute;inset:0;min-height:100%;opacity:.22;background-position:35% center}.authVisual:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,9,8,.25),#090908 100%),linear-gradient(0deg,#090908 0%,transparent 60%)}.authVisualLabel,.authVisualCaption{display:none}.authFormSide{position:relative;z-index:1;display:flex;min-height:calc(100vh - 64px);padding:38px 22px 48px;box-sizing:border-box}.authFormWrap{max-width:480px;margin:0 auto}.authEyebrow{font-size:9px;margin-bottom:20px}.authFormWrap h1{font-size:49px}.authIntro{font-size:8px;letter-spacing:.19em;margin-bottom:22px}.desktopBreak{display:none}.authField{height:53px;flex-basis:53px;gap:14px;padding:0 12px}.authDivider{gap:10px;font-size:8px;margin:22px 0 16px}.socialRegister{gap:9px}.socialRegister button{font-size:17px}.socialRegister small{font-size:8px;margin-left:7px}.authBottomText{font-size:11px;margin-top:24px}}
