@@ -11,57 +11,30 @@
 @media(max-width:800px){.hero{grid-template-columns:42% 58%;height:500px}.hero__copy{padding-left:8%}.hero__copy h1{font-size:clamp(43px,6vw,58px)}.storeGrid{gap:10px}.productCard__visual{height:190px}.mannequinBlock{grid-template-columns:42% 58%}.siteFooter__main{grid-template-columns:1fr .5fr .6fr}}
 @media(max-width:560px){.siteHeader{height:60px}.siteHeader__inner{padding:0 5vw}.siteLogo{font-size:22px}.siteNav,.siteHeader__right{display:none}.navToggle{display:block}.hero{grid-template-columns:1fr;height:auto;min-height:0;padding-top:60px}.hero__copy{padding:40px 8vw 30px}.hero__copy .eyebrow{margin-bottom:27px}.hero__copy h1{font-size:clamp(52px,14vw,70px)}.hero__tagline{margin:17px 0 20px}.hero__discover{margin-top:27px}.hero__visual{height:290px}.collectionBlock{padding:30px 5vw}.sectionHead h2{font-size:32px}.sectionHead{align-items:end}.allProducts{font-size:7px}.storeGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}.productCard__visual{height:clamp(145px,43vw,205px)}.productCard__name,.productCard__price{font-size:11px}.mannequinBlock{grid-template-columns:1fr}.mannequinCopy{padding:35px 8vw}.mannequinVisual{min-height:270px}.siteFooter{padding:28px 6vw 15px}.siteFooter__main{grid-template-columns:1fr 1fr;gap:25px}.siteFooter__brand{grid-column:1/-1}.siteFooter__brand>a{font-size:30px}.siteFooter__bottom{font-size:6px;flex-direction:column}.siteFooter__bottom div{gap:10px}.aboutWrap{grid-template-columns:1fr}}
 
-/* iNOAHJI full-bleed editorial hero update */
-.hero--editorial{
-  position:relative;
-  isolation:isolate;
-  display:flex;
-  align-items:center;
-  min-height:430px;
-  height:clamp(430px, 31vw, 520px);
-  padding:66px 5vw 0;
-  overflow:hidden;
-  border-bottom:1px solid rgba(255,255,255,.16);
-  background:#080807;
-}
-.hero__background,.hero__shade{position:absolute;inset:0;z-index:-2}
-.hero__background img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 43%;filter:grayscale(100%) brightness(.78) contrast(1.08)}
-.hero__shade{z-index:-1;background:linear-gradient(90deg,rgba(5,5,5,.92) 0%,rgba(5,5,5,.66) 27%,rgba(5,5,5,.08) 59%,rgba(5,5,5,.28) 100%),linear-gradient(0deg,rgba(0,0,0,.38),transparent 38%)}
-.hero--editorial .hero__copy{width:min(48%,590px);padding:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
-.hero--editorial .hero__copy .eyebrow{margin:0 0 28px;color:#c7ad7c}
-.hero--editorial .hero__copy h1{font-family:var(--serif);font-size:clamp(48px,5.1vw,76px);line-height:.96;letter-spacing:-.045em;font-weight:500;margin:0;text-transform:uppercase}
-.hero--editorial .hero__copy h1 em{font-weight:500}
-.hero--editorial .hero__tagline{font-size:clamp(11px,1.1vw,15px);letter-spacing:.025em;margin:22px 0 30px;color:#d0cbc3}
-.hero__viewButton{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-width:220px;padding:14px 18px;border:1px solid rgba(232,226,216,.72);color:#eee8df;text-decoration:none;font-size:10px;letter-spacing:.13em;transition:background .25s,border-color .25s}
-.hero__viewButton:hover{background:#d1b681;color:#100f0d;border-color:#d1b681}
-.hero__viewButton span{font-size:18px;color:#d1b681}
-.hero__viewButton:hover span{color:#100f0d}
-.heroMannequin{position:absolute;right:4.2vw;top:17%;width:min(360px,27vw);height:225px;display:block;color:#eee8df;text-decoration:none;border:1px solid rgba(232,226,216,.48);background:rgba(8,8,8,.78);backdrop-filter:blur(5px);overflow:hidden;transition:border-color .25s,background .25s}
-.heroMannequin:hover{border-color:#c9aa6c;background:rgba(8,8,8,.9)}
-.heroMannequin__copy{position:absolute;z-index:2;left:7%;top:12%;max-width:57%}
-.heroMannequin__copy p{font-family:var(--serif);font-size:clamp(17px,1.45vw,23px);line-height:1.15;letter-spacing:.035em;margin:0 0 22px}
-.heroMannequin__copy span{font-size:12px;line-height:1.65;color:#bcb6ad}
-.heroMannequin>img{position:absolute;right:1%;bottom:0;width:46%;height:94%;max-width:none;object-fit:contain;object-position:center bottom;filter:grayscale(100%) brightness(.95)}
-.heroMannequin__arrow{position:absolute;right:5%;bottom:7%;z-index:3;width:43px;height:37px;border:1px solid rgba(232,226,216,.6);display:grid;place-items:center;font-size:22px;line-height:1}
-.hero__pagination{position:absolute;right:5vw;bottom:8%;display:flex;align-items:center;gap:12px;color:#e6dfd5;font-size:11px;letter-spacing:.12em}
-.hero__pagination i{display:block;width:76px;height:1px;background:rgba(232,226,216,.7)}
-.hero__pagination span:last-child{color:#a9a197}
-@media(max-width:900px){
- .hero--editorial{height:480px;min-height:480px;padding-left:6vw}
- .hero--editorial .hero__copy{width:52%}
- .heroMannequin{right:4vw;top:15%;width:34vw;height:205px}
- .heroMannequin__copy span{font-size:10px}
-}
-@media(max-width:600px){
- .hero--editorial{height:690px;min-height:690px;align-items:flex-start;padding:125px 7vw 0}
- .hero__background img{object-position:58% center}
- .hero__shade{background:linear-gradient(90deg,rgba(5,5,5,.78),rgba(5,5,5,.12)),linear-gradient(0deg,rgba(0,0,0,.8),transparent 75%)}
- .hero--editorial .hero__copy{width:100%;max-width:440px}
- .hero--editorial .hero__copy h1{font-size:clamp(43px,12vw,62px)}
- .hero--editorial .hero__tagline{max-width:290px;line-height:1.6}
- .heroMannequin{top:auto;right:7vw;bottom:62px;width:min(330px,86vw);height:180px}
- .heroMannequin__copy p{font-size:18px;margin-bottom:12px}
- .heroMannequin__copy span{font-size:10px}
- .heroMannequin>img{width:43%}
- .hero__pagination{display:none}
-}
+/* iNOAHJI — PROVOCATIVE NEO-GOTHIC CAMPAIGN */
+:root{--blood:#741d27;--blood-bright:#9c2632;--ivory:#e8e1d8}
+.siteHeader{background:linear-gradient(180deg,rgba(4,4,4,.84),rgba(4,4,4,.22));border-bottom-color:rgba(226,215,204,.2)}
+.siteLogo{letter-spacing:.13em;text-transform:uppercase}
+.siteNav a:hover,.siteHeader__right a:hover{color:#b65a61}
+.hero--provocative{position:relative;isolation:isolate;display:block;min-height:690px;height:min(58vw,820px);padding:66px 0 0;overflow:hidden;background:#090808;border-bottom:1px solid rgba(226,215,204,.2)}
+.hero__backdrop{position:absolute;z-index:-3;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 43%;filter:brightness(.69) contrast(1.12) saturate(.78)}
+.hero__shade{position:absolute;z-index:-2;inset:0;background:linear-gradient(90deg,rgba(5,5,5,.94) 0%,rgba(5,5,5,.76) 25%,rgba(5,5,5,.14) 57%,rgba(5,5,5,.38) 100%),linear-gradient(0deg,rgba(4,4,4,.82),transparent 27%,rgba(4,4,4,.15) 80%)}
+.hero__campaignMark{position:absolute;z-index:-1;left:2.5vw;top:88px;color:rgba(126,25,35,.58);font-family:var(--serif);font-size:clamp(60px,10vw,150px);font-weight:600;line-height:.68;letter-spacing:-.09em;transform:rotate(-8deg);pointer-events:none;mix-blend-mode:screen}
+.hero__copy--provocative{position:absolute;left:5.2vw;top:50%;transform:translateY(-42%);width:min(48%,650px);padding:0;display:flex;align-items:flex-start;justify-content:center;z-index:2}
+.hero__copy--provocative .eyebrow{margin:0 0 29px;color:#c18c83;font-size:9px;letter-spacing:.25em}
+.hero__copy--provocative .eyebrow span{background:var(--blood-bright);width:27px}
+.hero__copy--provocative h1{font-family:var(--serif);font-size:clamp(55px,7.5vw,112px);font-weight:500;line-height:.82;letter-spacing:-.065em;text-transform:uppercase;text-shadow:0 3px 30px rgba(0,0,0,.45)}
+.hero__copy--provocative h1 em{color:#b78b83;font-weight:500}
+.hero__copy--provocative .hero__tagline{font-size:9px;line-height:1.8;letter-spacing:.19em;color:#d2c7be;margin:25px 0 27px;max-width:460px}
+.heroAction{display:inline-flex;align-items:center;justify-content:space-between;gap:42px;min-width:230px;padding:15px 18px;border:1px solid rgba(225,215,205,.8);color:#eee7df;text-decoration:none;font-size:9px;letter-spacing:.17em;background:rgba(8,7,7,.22);transition:background .25s,border-color .25s}
+.heroAction span{color:#c47778;font-size:17px}.heroAction:hover{background:var(--blood);border-color:var(--blood)}
+.hero__subline{margin:25px 0 0;color:#c47778;font-size:8px;letter-spacing:.28em}
+.mannequinCard{position:absolute;z-index:3;right:4.5vw;top:29%;width:min(29vw,390px);min-height:230px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:24px 17px 20px 23px;border:1px solid rgba(230,220,210,.46);background:linear-gradient(120deg,rgba(8,7,7,.91),rgba(8,7,7,.63));color:#eee5dc;text-decoration:none;backdrop-filter:blur(8px);transition:border-color .25s,transform .25s}
+.mannequinCard:hover{border-color:#a44a50;transform:translateY(-4px)}
+.mannequinCard__copy{position:relative;z-index:2;max-width:65%}.mannequinCard__eyebrow{font-size:7px;letter-spacing:.2em;color:#bd7773}.mannequinCard h2{font-family:var(--serif);font-size:clamp(22px,2.2vw,32px);line-height:.98;font-weight:500;margin:15px 0}.mannequinCard h2 em{color:#c6aaa0}.mannequinCard p{font-size:11px;line-height:1.7;color:#c6beb6;margin:16px 0}.mannequinCard__cta{display:flex;align-items:center;gap:15px;font-size:7px;letter-spacing:.16em;color:#d8c9bf}.mannequinCard__cta b{font-size:16px;color:#c47778;font-weight:400}
+.mannequinCard img{width:37%;height:190px;object-fit:contain;object-position:center bottom;filter:grayscale(100%) contrast(1.08) brightness(.83);mix-blend-mode:screen}
+.hero__footerline{position:absolute;left:5.2vw;right:4.5vw;bottom:24px;display:flex;align-items:center;gap:25px;color:#e6ddd3;font-size:8px;letter-spacing:.2em;z-index:2}.hero__footerline>span:first-child{display:flex;align-items:center;gap:10px}.hero__footerline i{display:inline-block;width:70px;height:1px;background:#a34a50}.hero__footerMotto{margin-left:auto;color:#bda49b}.hero__cross{font-size:18px;color:#a7474e}.hero__vertical{position:absolute;right:17px;top:50%;writing-mode:vertical-rl;color:rgba(236,226,216,.58);font-size:7px;letter-spacing:.25em}
+.collectionBlock--provocative{background:#090808;padding-top:48px}.collectionBlock--provocative .eyebrow{color:#b56b68}.collectionBlock--provocative .eyebrow span{background:var(--blood)}.collectionBlock--provocative .sectionHead h2 em{color:#b99b91}.collectionBlock--provocative .allProducts span{color:#b65a61}.collectionBlock--provocative .productCard__visual{border:1px solid rgba(220,205,195,.14);background:#171313}.collectionBlock--provocative .productCard__visual img{filter:grayscale(100%) contrast(1.06) brightness(.76)}.collectionBlock--provocative .productCard:hover .productCard__visual img{filter:grayscale(75%) contrast(1.1) brightness(.96)}.collectionBlock--provocative .productCard__price{color:#bd7773}
+.manifestoStrip{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,44px);padding:20px 4vw;background:#160d0e;border-top:1px solid rgba(156,38,50,.42);border-bottom:1px solid rgba(156,38,50,.42);color:#d9c9bf;font-size:8px;letter-spacing:.25em;white-space:nowrap;overflow:hidden}.manifestoStrip i{font-style:normal;color:#a83d48;font-size:13px}
+@media(max-width:800px){.hero--provocative{min-height:650px;height:76vh}.hero__copy--provocative{left:6vw;width:56%;top:48%}.hero__copy--provocative h1{font-size:clamp(52px,8vw,78px)}.mannequinCard{right:4vw;top:31%;width:34vw;min-height:190px;padding:15px}.mannequinCard img{height:150px}.mannequinCard p{font-size:9px}.hero__campaignMark{top:100px}.hero__vertical{display:none}}
+@media(max-width:560px){.hero--provocative{min-height:760px;height:92vh;padding-top:60px}.hero__backdrop{object-position:53% center}.hero__shade{background:linear-gradient(90deg,rgba(5,5,5,.8),rgba(5,5,5,.16) 85%),linear-gradient(0deg,rgba(4,4,4,.9),transparent 65%)}.hero__campaignMark{font-size:82px;left:3vw;top:95px}.hero__copy--provocative{top:38%;left:7vw;width:86%;transform:translateY(-20%)}.hero__copy--provocative .eyebrow{font-size:7px;margin-bottom:23px}.hero__copy--provocative h1{font-size:clamp(54px,14vw,76px)}.hero__copy--provocative .hero__tagline{font-size:7px;max-width:300px}.heroAction{min-width:205px;padding:13px 14px}.hero__subline{font-size:7px}.mannequinCard{top:auto;bottom:76px;right:6vw;width:88vw;min-height:145px;padding:13px 16px}.mannequinCard__copy{max-width:70%}.mannequinCard h2{font-size:25px;margin:8px 0}.mannequinCard p{font-size:9px;margin:8px 0}.mannequinCard img{height:125px;width:29%}.mannequinCard__eyebrow{font-size:6px}.hero__footerline{left:7vw;right:7vw;bottom:19px;gap:10px;font-size:7px}.hero__footerline i{width:30px}.hero__footerMotto{font-size:6px;letter-spacing:.1em}.hero__cross{font-size:14px}.collectionBlock--provocative{padding:30px 5vw}.collectionBlock--provocative .sectionHead h2{font-size:30px}.manifestoStrip{justify-content:flex-start;gap:15px;font-size:7px;padding:16px 5vw}}
