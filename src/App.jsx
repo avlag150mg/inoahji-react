@@ -6,6 +6,8 @@ import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
 import Store from './pages/Store.jsx';
+import Register from './pages/Register.jsx';
+import Login from './pages/Login.jsx';
 
 function ScrollToHash() {
   const location = useLocation();
@@ -28,17 +30,30 @@ function ScrollToHash() {
 }
 
 export default function App() {
+  const location = useLocation();
+  const isAuthPage = location.pathname === '/register' || location.pathname === '/login';
+
   return (
     <>
       <ScrollToHash />
-      <Header />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/store" element={<Store />} />
-      </Routes>
-      <Footer />
+      {isAuthPage ? (
+        <Routes>
+          <Route path="/register" element={<Register />} />
+          <Route path="/login" element={<Login />} />
+        </Routes>
+      ) : (
+        <>
+          <Header />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/store" element={<Store />} />
+              <Route path="/register" element={<Register />} />
+          </Routes>
+          <Footer />
+        </>
+      )}
     </>
   );
 }

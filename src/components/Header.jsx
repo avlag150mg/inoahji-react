@@ -28,6 +28,7 @@ export default function Header() {
         <div className="siteHeader__right">
           <Link to="/contact">CONTACT</Link>
           <Link to="/store">STORE <span>↗</span></Link>
+            <Link to="/register">REGISTER</Link>
         </div>
         <button className="navToggle" type="button" aria-label="Toggle menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)}><i/><i/></button>
       </div>

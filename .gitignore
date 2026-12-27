@@ -17,3 +17,10 @@ dist/
 .env
 .env.*
 !.env.example
+
+node_modules/
+.idea/
+dist/
+.env
+.env.*
+!.env.example
