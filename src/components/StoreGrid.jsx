@@ -14,7 +14,7 @@ export default function StoreGrid() {
       {products.slice(0, 4).map((product, index) => (
         <Link className="productCard" to="/store" key={product.id}>
           <div className="productCard__visual">
-            <img src={imagePath(product.img)} alt={product.name || 'iNOAHJI garment'} />
+            <img src={imagePath(product.img)} alt={product.name || 'iNOAHJI garment'} loading="lazy" decoding="async" />
             <span className="productCard__number">0{index + 1}</span>
             <span className="productCard__quick">VIEW PIECE ↗</span>
           </div>

@@ -35,7 +35,7 @@ export default function Home() {
           <Link className="outlineGold" to="/store">TRY ON VIRTUALLY <span>⟶</span></Link>
         </div>
         <div className="mannequinVisual">
-          <img src="/assets/virtual-mannequin.jpg" alt="iNOAHJI virtual mannequin wearing a black outfit" />
+          <img src="/assets/virtual-mannequin.jpg" alt="iNOAHJI virtual mannequin wearing a black outfit" loading="lazy" decoding="async" />
           <span className="mannequinIndex">01 / 03</span>
         </div>
       </section>

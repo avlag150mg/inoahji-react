@@ -6,7 +6,7 @@ function pixelateCanvas(canvas, imgSrc, pixelSize = 18) {
   img.onload = () => {
     const w = canvas.width;
     const h = canvas.height;
-    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
     const ar = img.width / img.height;
@@ -28,7 +28,7 @@ function pixelateCanvas(canvas, imgSrc, pixelSize = 18) {
     tmp.width = dw;
     tmp.height = dh;
 
-    const tctx = tmp.getContext('2d', { willReadFrequently: true });
+    const tctx = tmp.getContext('2d');
     if (!tctx) return;
 
     tctx.imageSmoothingEnabled = false;
@@ -41,16 +41,19 @@ function pixelateCanvas(canvas, imgSrc, pixelSize = 18) {
     ctx.filter = 'none';
   };
   img.src = imgSrc;
+  return () => {
+    img.onload = null;
+  };
 }
 
-export default function PixelCanvas({ src, pixel = 18, width = 900, height = 900, className = 'pixelCanvas' }) {
+export default function PixelCanvas({ src, pixel = 18, width = 900, height = 900, className = 'pixelCanvas', alt = 'Pixelated iNOAHJI portrait' }) {
   const ref = useRef(null);
 
   useEffect(() => {
     const c = ref.current;
     if (!c || !src) return;
-    pixelateCanvas(c, src, pixel);
-  }, [src, pixel]);
+    return pixelateCanvas(c, src, Math.max(1, pixel));
+  }, [src, pixel, width, height]);
 
-  return <canvas ref={ref} className={className} width={width} height={height} />;
+  return <canvas ref={ref} className={className} width={width} height={height} role="img" aria-label={alt}>{alt}</canvas>;
 }

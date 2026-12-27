@@ -6,6 +6,7 @@ import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
 import Store from './pages/Store.jsx';
+import NotFound from './pages/NotFound.jsx';
 
 function ScrollToHash() {
   const location = useLocation();
@@ -37,6 +38,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/store" element={<Store />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
     </>

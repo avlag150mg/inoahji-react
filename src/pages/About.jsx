@@ -6,7 +6,7 @@ export default function About() {
     <main style={{ paddingTop: 92 }}>
       <section className="section" style={{ minHeight: '70vh' }}>
         <div className="container">
-          <h2 className="sectionTitle">ABOUT iNOAHJI</h2>
+          <h1 className="sectionTitle">ABOUT iNOAHJI</h1>
           <div className="aboutWrap">
             <div className="aboutImg">
               <PixelCanvas src="/assets/portrait.jpg" pixel={18} />
